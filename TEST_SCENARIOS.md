@@ -11,7 +11,7 @@ This checklist outlines the key positive, negative, boundary, UI, API, and integ
 ### Positive scenarios
 - [x] Create a Circle geozone and verify the success notification, saved data, and UI display.
 - [x] Import a Polygon geozone using a GeoJSON file and verify the saved data and UI display.
-- [] Create a Line geozone.
+- [ ] Create a Line geozone.
 - [ ] Create a geozone using only the required fields.
 - [ ] Verify that all available colors can be selected and correctly applied.
 - [ ] Verify that all available border thickness values can be selected and applied.
