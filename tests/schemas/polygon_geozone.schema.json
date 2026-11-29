@@ -1,0 +1,89 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+        "id",
+        "name",
+        "type",
+        "ui_settings",
+        "is_private",
+        "custom_settings",
+        "area_m2",
+        "geozone_sets_ids",
+        "description",
+        "center",
+        "is_active",
+        "created_at"
+    ],
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "name": {
+            "type": "string"
+        },
+        "type": {
+            "const": "polygon"
+        },
+        "ui_settings": {
+            "type": "object",
+            "required": [
+                "color",
+                "visibility_from",
+                "visibility_to",
+                "line_thickness"
+            ],
+            "properties": {
+                "color": {
+                    "type": "string"
+                },
+                "visibility_from": {
+                    "type": "number"
+                },
+                "visibility_to": {
+                    "type": "number"
+                },
+                "line_thickness": {
+                    "type": "number"
+                }
+            }
+        },
+        "is_private": {
+            "type": "boolean"
+        },
+        "custom_settings": {
+            "type": "object"
+        },
+        "area_m2": {
+            "type": "number",
+            "exclusiveMinimum": 0
+        },
+        "geozone_sets_ids": {
+            "type": "array",
+            "items": {
+                "type": "integer"
+            }
+        },
+        "description": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "center": {
+            "type": "array",
+            "items": {
+                "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+        },
+        "is_active": {
+            "type": "boolean"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time"
+        }
+    }
+}
